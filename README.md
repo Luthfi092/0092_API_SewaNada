@@ -56,6 +56,7 @@ Aplikasi Android untuk menyewa dan menyewakan alat musik. Penyewa mencari dan me
 
 - **Initial commit, struktur repository, `.gitignore`, dan README awal.
 - **Dokumen Perancangan** SRS mengikuti template, use case, activity, class diagram, dan ERD.
+- **Menambakan db.js(pool mysql)
 
 
 
