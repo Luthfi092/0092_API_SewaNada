@@ -58,7 +58,13 @@ Aplikasi Android untuk menyewa dan menyewakan alat musik. Penyewa mencari dan me
 - **Dokumen Perancangan** SRS mengikuti template, use case, activity, class diagram, dan ERD.
 - **Menambakan db.js(pool mysql)
 
+### Minggu 2 ([14/12/26] - [16/12/26])
 
-
-
-
+- **Skema Database & Koneksi**: Perancangan skema MySQL enam tabel (users, refresh_tokens, categories, instruments, rentals, reviews) lengkap dengan relasi foreign key, serta konfigurasi koneksi database memakai connection pool.
+- **Fondasi Backend**: Pembuatan helper respons JSON yang seragam (sukses dan galat) dan helper pembuatan serta verifikasi token JWT dan refresh token.
+- **Sistem Autentikasi**: Implementasi register dengan hash password bcrypt, login, pembaruan access token lewat refresh token, logout, serta lihat dan ubah profil pengguna.
+- **Otorisasi Berbasis Peran**: Middleware verifikasi token JWT dan pembatasan akses endpoint untuk tiga peran (renter, owner, admin).
+- **CRUD Kategori**: Endpoint kategori alat musik khusus admin dengan pencarian nama dan validasi nama unik.
+- **CRUD Alat Musik**: Endpoint alat milik owner dengan pengecekan kepemilikan, pencarian nama/merek/kategori, filter ketersediaan berdasarkan rentang tanggal, dan penghapusan aman bila alat masih punya pesanan aktif.
+- **Unggah Foto**: Middleware multer untuk unggah foto alat (JPG/PNG, maksimal 2 MB) dan penyiapan folder `uploads`.
+- **Entry Point Server**: Server Express dengan CORS, parser JSON, penyajian berkas unggahan, dan penanganan galat terpusat.
