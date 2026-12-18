@@ -68,3 +68,11 @@ Aplikasi Android untuk menyewa dan menyewakan alat musik. Penyewa mencari dan me
 - **CRUD Alat Musik**: Endpoint alat milik owner dengan pengecekan kepemilikan, pencarian nama/merek/kategori, filter ketersediaan berdasarkan rentang tanggal, dan penghapusan aman bila alat masih punya pesanan aktif.
 - **Unggah Foto**: Middleware multer untuk unggah foto alat (JPG/PNG, maksimal 2 MB) dan penyiapan folder `uploads`.
 - **Entry Point Server**: Server Express dengan CORS, parser JSON, penyajian berkas unggahan, dan penanganan galat terpusat.
+
+### Minggu 3 ([17/12/26] - [18/12/26])
+
+- **Transaksi Sewa**: Pemesanan dengan pengecekan stok bentrok di dalam transaksi database, total harga dihitung oleh server, alur status (pending, approved, ongoing, returned, rejected, cancelled), pembatalan oleh penyewa, pencatatan status pembayaran oleh owner, dan endpoint nota.
+- **Review & Rating**: CRUD review yang hanya boleh dibuat untuk pesanan berstatus returned, satu review per pesanan, dengan perhitungan rating rata-rata alat.
+- **Administrasi Pengguna**: Daftar dan pencarian pengguna, ubah peran, dan hapus pengguna oleh admin.
+- **Routing API**: Pemetaan seluruh endpoint REST beserta pembatasan peran pada tiap rute.
+- **Data Awal & Dependensi**: Skrip seed berisi akun demo tiga peran, kategori, dan alat musik, serta dependensi dan skrip npm untuk backend.
